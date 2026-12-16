@@ -1,0 +1,10 @@
+冬至 CLUB 新版上传说明（iPhone）
+
+1. 下载并解压 dongzhi_club_complete.zip。
+2. 打开 GitHub 仓库 dongzhi-club。
+3. 进入仓库文件列表，选择 Add file / Upload files。
+4. 上传解压后的三个网站文件：index.html、style.css、app.js（README 和本说明可一并上传）。
+5. 如果 GitHub 提示同名文件，选择替换/提交更改；不要把 ZIP 文件直接当作网站页面上传。
+6. 等待 GitHub Pages 部署完成，再打开原来的网站地址刷新查看。
+
+注意：这会替换当前静态网站前端。正式运营所需服务器、数据库、登录鉴权、实时群聊、AI API 和真实收款核验仍需后续接入，不能只靠 GitHub Pages 静态托管完成。
