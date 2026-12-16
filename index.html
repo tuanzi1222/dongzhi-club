@@ -1,12 +1,31 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#17233f"><title>冬至 CLUB｜一起开黑</title><link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eaf5fb"><title>冬至 CLUB · 冬日陪伴俱乐部</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="app-shell">
-<header class="topbar"><div class="brand"><div class="brand-mark">冬</div><div><b>冬至 CLUB</b><small>PLAY TOGETHER ✦</small></div></div><button class="avatar-mini" aria-label="个人中心" data-go="我的">团</button></header>
-<main id="app" class="page"></main>
-<nav class="tabbar" aria-label="主导航"><button class="tab active" data-tab="首页"><span>⌂</span><small>首页</small></button><button class="tab" data-tab="陪玩"><span>♡</span><small>陪玩</small></button><button class="tab" data-tab="排行榜"><span>♛</span><small>排行</small></button><button class="tab" data-tab="消息"><span>✉</span><small>消息</small></button><button class="tab" data-tab="我的"><span>☻</span><small>我的</small></button></nav>
-</div><div id="toast" class="toast"></div><script src="app.js"></script>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">❄</div><div><b>冬至 <span>CLUB</span></b><small>WINTER COMPANION CLUB</small></div></div>
+    <div class="top-actions"><span class="season-pill">✦ 冬日限定</span><button class="avatar">团</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow">A LITTLE WARMTH IN WINTER</div><h1>把冬天的快乐，<br><em>分享给同频的人。</em></h1><p>在冬至 CLUB，遇见默契队友与温柔陪伴。</p><div class="hero-tags"><span>✧ 精选陪伴</span><span>❄ 冬日企划</span><span>♡ 温暖相遇</span></div></div>
+      <div class="hero-art"><div class="moon"></div><div class="snowbear">🐻‍❄️</div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="snowflake">❄</span></div>
+    </section>
+    <section class="role-switch">
+      <div><small>WORKSPACE</small><h2>选择你的工作空间</h2></div>
+      <div class="role-tabs" id="roleTabs">
+        <button class="active" data-role="owner">老板端</button><button data-role="player">陪玩端</button><button data-role="admin">管理后台</button>
+      </div>
+    </section>
+    <section id="workspace" class="workspace"></section>
+  </main>
+  <footer>冬至 CLUB <span>·</span> 让每一次相遇，都有冬日的温度</footer>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
 </body></html>
