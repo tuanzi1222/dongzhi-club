@@ -1,125 +1,120 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#fff7fb">
-  <title>冬至 CLUB｜把快乐送到你身边</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eef7ff">
+<title>冬至 CLUB</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div class="brand-lockup">
-        <div class="brand-mark">❄</div>
-        <div><div class="brand-name">冬至 <span>CLUB</span></div><div class="brand-sub">把快乐送到你身边</div></div>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><span class="snow">❄</span><div><b>冬至 CLUB</b><small>WINTER SOLSTICE CLUB</small></div></div>
+    <button class="ghost" id="roleBtn">老板端⌄</button>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="hero-copy"><span class="eyebrow">A LITTLE WINTER MAGIC</span><h1>把喜欢的时光<br>留在冬日里。</h1><p>选择游戏与服务项目，开启今天的陪伴。</p></div>
+        <div class="mascot">☃️<span>✦</span></div>
       </div>
-      <button class="icon-button" aria-label="通知" id="noticeBtn">♧<i class="dot"></i></button>
-    </header>
+      <div class="section-head"><div><small>CHOOSE YOUR GAME</small><h2>选择游戏</h2></div><span class="muted">精选项目</span></div>
+      <div class="game-grid">
+        <button class="game-card selected" data-game="王者荣耀"><span class="game-icon pink">⚔️</span><b>王者荣耀</b><small>MOBA · 竞技</small></button>
+        <button class="game-card" data-game="和平精英"><span class="game-icon blue">🎯</span><b>和平精英</b><small>射击 · 战术</small></button>
+        <button class="game-card" data-game="英雄联盟"><span class="game-icon violet">🪄</span><b>英雄联盟</b><small>MOBA · 竞技</small></button>
+        <button class="game-card" data-game="其他游戏"><span class="game-icon mint">❄️</span><b>其他游戏</b><small>更多精彩</small></button>
+      </div>
+      <div class="section-head"><div><small>CLUB SERVICES</small><h2>服务项目</h2></div><span class="muted">选择后确认订单</span></div>
+      <div id="projectList" class="project-list"></div>
+      <div class="note">付款只会在你选定服务项目并确认订单后出现。</div>
+    </section>
 
-    <main>
-      <section class="workspace" id="ownerView">
-        <div class="welcome-row">
-          <div><p class="eyebrow">TUESDAY · WINTER CLUB</p><h1>今天想和谁<br><em>快乐开黑？</em></h1></div>
-          <div class="mascot" aria-label="雪团北极熊">🐻‍❄️<span>✦</span></div>
-        </div>
-        <div class="hero-card">
-          <div class="hero-copy"><span class="pill">冬日限定 · 温柔陪伴</span><h2>你的专属<br>游戏搭子已就位</h2><p>遇见合拍的人，享受每一场游戏。</p><button class="primary-button" data-scroll="games">开始挑选 <b>→</b></button></div>
-          <div class="hero-art"><div class="snow-globe">🐻‍❄️<small>❄　✦　❄</small></div><span class="spark s1">✧</span><span class="spark s2">✦</span></div>
-        </div>
+    <section id="companions" class="page">
+      <div class="page-title"><small>MEET YOUR PARTNER</small><h1>陪玩</h1><p>听听声音，认识陪伴你的 TA。</p></div>
+      <div class="companion-card"><div class="avatar">🌙</div><div class="companion-info"><b>小月亮</b><small>王者荣耀 · 温柔陪伴</small><div class="voice">▶　语音介绍　　0:12</div></div><span class="level">星耀</span></div>
+      <div class="companion-card"><div class="avatar lavender">🧸</div><div class="companion-info"><b>奶糖</b><small>和平精英 · 欢乐气氛组</small><div class="voice">▶　语音介绍　　0:18</div></div><span class="level">钻石</span></div>
+      <div class="note">演示资料；正式版由后台审核通过的陪玩资料生成。</div>
+    </section>
 
-        <div class="section-heading" id="games"><div><span class="eyebrow">FIND YOUR GAME</span><h2>挑选游戏</h2></div><button class="text-button" id="allGames">全部项目 ↗</button></div>
-        <div class="game-grid">
-          <button class="game-card game-pink" data-game="王者荣耀"><span class="game-icon">⚔️</span><b>王者荣耀</b><small>默契上分 · 甜蜜双排</small><i>›</i></button>
-          <button class="game-card game-blue" data-game="和平精英"><span class="game-icon">🪂</span><b>和平精英</b><small>战术配合 · 欢乐吃鸡</small><i>›</i></button>
-          <button class="game-card game-purple" data-game="英雄联盟"><span class="game-icon">🪄</span><b>英雄联盟</b><small>峡谷同行 · 并肩作战</small><i>›</i></button>
-          <button class="game-card game-cream" data-game="蛋仔派对"><span class="game-icon">🥚</span><b>蛋仔派对</b><small>轻松派对 · 快乐整活</small><i>›</i></button>
-        </div>
+    <section id="rank" class="page">
+      <div class="page-title"><small>CLUB LEADERBOARD</small><h1>排行榜</h1><p>每一份热爱，都值得被看见。</p></div>
+      <div class="tabs"><button class="tab active">陪玩接单榜</button><button class="tab">老板消费榜</button><button class="tab">人气榜</button></div>
+      <div class="rank-row"><strong>1</strong><span class="avatar tiny">🌙</span><b>小月亮</b><span class="muted">本周 28 单</span></div>
+      <div class="rank-row"><strong>2</strong><span class="avatar tiny lavender">🧸</span><b>奶糖</b><span class="muted">本周 23 单</span></div>
+      <div class="rank-row"><strong>3</strong><span class="avatar tiny peach">🐰</span><b>桃桃</b><span class="muted">本周 19 单</span></div>
+    </section>
 
-        <div class="section-heading"><div><span class="eyebrow">TODAY'S PICKS</span><h2>今日推荐</h2></div><button class="text-button" data-tab="players">更多陪玩 ↗</button></div>
-        <div class="player-strip">
-          <article class="player-card"><div class="avatar avatar-a">🌷</div><div class="player-info"><b>桃桃不迟到</b><span>王者荣耀 · 温柔甜妹</span><small>♡ 4.98　在线中</small></div><button class="round-arrow" data-player="桃桃不迟到">↗</button></article>
-          <article class="player-card"><div class="avatar avatar-b">🧸</div><div class="player-info"><b>奶芙小熊</b><span>和平精英 · 欢乐气氛组</span><small>♡ 4.96　在线中</small></div><button class="round-arrow" data-player="奶芙小熊">↗</button></article>
-        </div>
-        <div class="soft-banner"><span>🎀</span><div><b>新朋友见面礼</b><small>活动内容与优惠以平台实际配置为准</small></div><span class="banner-arrow">›</span></div>
-      </section>
+    <section id="messages" class="page">
+      <div class="page-title"><small>YOUR MESSAGES</small><h1>消息</h1><p>重要通知与专属群聊都在这里。</p></div>
+      <div class="message-card"><span class="msg-icon">✦</span><div><b>系统通知</b><small>欢迎来到冬至 CLUB</small></div><span class="muted">刚刚</span></div>
+      <div class="section-head"><h2>我的群聊</h2></div>
+      <div class="message-card"><span class="msg-icon blue-bg">❄</span><div><b>冬至 CLUB 客服群</b><small>有问题可以随时联系管理</small></div><span class="dot"></span></div>
+      <div class="message-card"><span class="msg-icon pink-bg">♡</span><div><b>VIP 专属小窝</b><small>预存客户专属群聊</small></div></div>
+      <p class="note">订单群聊将在老板选定陪玩后创建。普通订单群聊按约定在结束满 3 天后解散；VIP 专属群长期保留。</p>
+    </section>
 
-      <section class="workspace hidden" id="playersView">
-        <div class="page-intro"><span class="eyebrow">MEET YOUR TEAMMATES</span><h1>遇见心动搭子</h1><p>看看谁和你最合拍 ♡</p></div>
-        <div class="filter-row"><button class="filter active">全部</button><button class="filter">王者荣耀</button><button class="filter">和平精英</button><button class="filter">蛋仔派对</button></div>
-        <article class="talent-card"><div class="talent-top"><div class="avatar avatar-a big">🌷</div><div class="talent-name"><b>桃桃不迟到 <span class="online"></span></b><small>温柔甜妹 · 声音软软的</small><span class="rating">♡ 4.98　|　好评如潮</span></div><button class="round-arrow" data-player="桃桃不迟到">↗</button></div><p>“一起慢慢上分，也可以只是快乐聊天呀。”</p><div class="tag-row"><span>王者荣耀</span><span>辅助/中路</span><span>耐心细致</span></div><div class="talent-bottom"><small>已通过平台服务审核</small><button class="outline-button" data-player="桃桃不迟到">查看资料</button></div></article>
-        <article class="talent-card"><div class="talent-top"><div class="avatar avatar-b big">🧸</div><div class="talent-name"><b>奶芙小熊 <span class="online"></span></b><small>气氛担当 · 活泼开朗</small><span class="rating">♡ 4.96　|　好评如潮</span></div><button class="round-arrow" data-player="奶芙小熊">↗</button></div><p>“落地成盒也没关系，开心最重要！”</p><div class="tag-row"><span>和平精英</span><span>团队配合</span><span>欢乐聊天</span></div><div class="talent-bottom"><small>已通过平台服务审核</small><button class="outline-button" data-player="奶芙小熊">查看资料</button></div></article>
-        <article class="talent-card"><div class="talent-top"><div class="avatar avatar-c big">🐰</div><div class="talent-name"><b>月亮兔兔 <span class="online"></span></b><small>元气满满 · 认真陪伴</small><span class="rating">♡ 4.95　|　人气上升</span></div><button class="round-arrow" data-player="月亮兔兔">↗</button></div><p>“今天也要收获好多好多快乐！”</p><div class="tag-row"><span>蛋仔派对</span><span>趣味闯关</span><span>元气活泼</span></div><div class="talent-bottom"><small>已通过平台服务审核</small><button class="outline-button" data-player="月亮兔兔">查看资料</button></div></article>
-      </section>
+    <section id="mine" class="page">
+      <div class="page-title"><small>MY WINTER SPACE</small><h1>我的</h1></div>
+      <div class="profile"><div class="avatar">🩵</div><div><b>冬日访客</b><small>老板账户 · VIP 等级待开通</small></div></div>
+      <div class="wallet"><small>预存余额</small><h2>¥ 0.00</h2><button class="primary" id="rechargeBtn">充值</button></div>
+      <div class="menu-list"><button>冠名卡 <span>›</span></button><button>我的订单 <span>›</span></button><button>赠送礼物记录 <span>›</span></button><button>邀请陪玩 <span>›</span></button><button>联系客服 <span>›</span></button></div>
+    </section>
 
-      <section class="workspace hidden" id="rankView">
-        <div class="page-intro"><span class="eyebrow">CLUB HONORS</span><h1>人气排行榜</h1><p>每一份喜欢，都值得被看见 ✨</p></div>
-        <div class="rank-tabs"><button class="active">本周人气</button><button>好评榜</button><button>新人榜</button></div>
-        <div class="podium"><div class="podium-person second"><div class="avatar">🧸</div><b>奶芙小熊</b><small>NO.2</small></div><div class="podium-person first"><div class="crown">♕</div><div class="avatar">🌷</div><b>桃桃不迟到</b><small>NO.1</small></div><div class="podium-person third"><div class="avatar">🐰</div><b>月亮兔兔</b><small>NO.3</small></div></div>
-        <div class="rank-list"><div><span>04</span><b>星星汽水</b><small>♡ 4.93</small></div><div><span>05</span><b>小雪团团</b><small>♡ 4.91</small></div><div><span>06</span><b>云朵软糖</b><small>♡ 4.89</small></div></div>
-      </section>
+    <section id="checkout" class="page">
+      <button class="back" id="backProjects">‹ 返回项目</button>
+      <div class="page-title"><small>ORDER CONFIRMATION</small><h1>确认订单</h1><p>确认服务内容后，进入付款步骤。</p></div>
+      <div class="checkout-card">
+        <div class="line"><span>游戏</span><b id="chosenGame">王者荣耀</b></div>
+        <div class="line"><span>服务项目</span><b id="chosenProject">标准陪玩</b></div>
+        <div class="line"><span>服务时长</span><b id="chosenDuration">1 小时</b></div>
+        <div class="line"><span>附加服务</span><b id="chosenExtras">无</b></div>
+        <div class="line total"><span>订单金额</span><b id="chosenPrice">¥ 38.88</b></div>
+      </div>
+      <label class="check"><input type="checkbox" id="agreeOrder" checked> 我已确认项目、时长及附加服务</label>
+      <button class="primary wide" id="goPayment">确认订单并前往付款</button>
+    </section>
 
-      <section class="workspace hidden" id="messagesView">
-        <div class="page-intro"><span class="eyebrow">YOUR LITTLE CORNER</span><h1>消息</h1><p>重要消息与温暖陪伴都在这里。</p></div>
-        <div class="notice-panel"><div class="notice-title"><b>通知</b><span>平台公告 · 系统通知 · 订单通知</span></div><div class="notice-item"><span class="notice-icon">📣</span><div><b>欢迎来到冬至 CLUB</b><small>平台公告 · 欢迎开启你的冬日游戏时光</small></div><time>今天</time></div><div class="notice-item"><span class="notice-icon">❄️</span><div><b>账户安全提醒</b><small>请妥善保管账号信息，谨防诈骗。</small></div><time>今天</time></div></div>
-        <div class="section-heading"><div><span class="eyebrow">CHATS</span><h2>群聊列表</h2></div></div>
-        <div class="empty-chat"><div>💌</div><b>还没有聊天记录</b><p>完成下单后，你的专属订单群会出现在这里。</p></div>
-        <div class="vip-nest"><span>🏡</span><div><b>VIP 专属小窝</b><small>和喜欢的搭子，拥有长期温暖的小空间</small></div><span>›</span></div>
-      </section>
+    <section id="payment" class="page">
+      <button class="back" id="backCheckout">‹ 返回订单确认</button>
+      <div class="page-title"><small>SECURE CHECKOUT</small><h1>订单付款</h1><p>请按订单金额完成付款，再上传成功截图。</p></div>
+      <div class="pay-order"><small>订单编号</small><b id="orderNo">DZ-DEMO-0001</b><small>本单应付金额</small><strong id="payAmount">¥38.88</strong></div>
+      <div class="pay-methods"><button class="pay-method active" data-method="微信"><span class="wechat">微</span><b>微信支付</b><i>✓</i></button><button class="pay-method" data-method="支付宝"><span class="alipay">支</span><b>支付宝</b><i>✓</i></button></div>
+      <div class="qr-placeholder"><div class="qr-pattern">▦</div><b id="qrLabel">微信收款二维码</b><small>正式版显示管理端配置的收款二维码</small></div>
+      <label class="upload-box" for="receiptInput"><span>＋</span><b>上传付款成功截图</b><small>只需上传截图，无需填写金额或交易信息</small><input id="receiptInput" type="file" accept="image/*"></label>
+      <div id="receiptPreview" class="preview hidden"></div>
+      <button class="primary wide" id="submitReceipt" disabled>提交截图，开始 AI 初审</button>
+      <p class="fineprint">AI 初审通过后可继续正常选陪玩。截图检查不能单独证明资金真实到账；个人收款码阶段仍需管理端事后核对实际收款记录。</p>
+    </section>
 
-      <section class="workspace hidden" id="meView">
-        <div class="profile-header"><div class="avatar profile-avatar">❄️</div><div><span class="eyebrow">MY WINTER CLUB</span><h1>冬日访客</h1><p>登录后解锁完整会员体验</p></div><button class="outline-button" id="loginBtn">登录 / 注册</button></div>
-        <div class="membership"><div><span>✧ CLUB MEMBER</span><h2>开启你的冬日会员旅程</h2><p>余额、等级与专属权益将在正式上线后展示</p></div><div class="membership-icon">🎀</div></div>
-        <div class="balance-row"><div><small>预存余额</small><b>¥ --</b></div><div><small>赠送余额</small><b>¥ --</b></div><button class="recharge" id="rechargeBtn">充值 <span>＋</span></button></div>
-        <div class="menu-card"><button>我的订单 <span>›</span></button><button>我的评价 <span>›</span></button><button>礼物记录 <span>›</span></button><button data-tab="messages">我的消息 <span>›</span></button><button>联系客服 <span>›</span></button><button>优惠活动 <span>›</span></button><button>账户设置 <span>›</span></button></div>
-        <div class="switch-card"><div class="switch-icon">🎧</div><div><b>陪玩工作台</b><small>成为陪玩，开启你的接单旅程</small></div><button id="switchPlayer">切换陪玩端 ↗</button></div>
-        <div class="apply-card"><span>🌟</span><div><b>想成为冬至陪玩？</b><small>提交资料并通过平台审核后，即可进入陪玩工作台。</small></div><button id="applyPlayer">申请成为陪玩</button></div>
-      </section>
+    <section id="aiResult" class="page">
+      <div class="result-icon">❄</div><div class="page-title center"><small>WINTER AI CHECK</small><h1>AI 初审报告</h1><p id="aiSummary">正在检查付款截图…</p></div>
+      <div id="checks" class="check-list"></div>
+      <div class="risk-box"><b id="riskTitle">初审结果</b><p id="riskText">模拟初审结果。正式版需接入 OCR、图像风险检测和服务器端重复凭证校验。</p></div>
+      <button class="primary wide" id="continueOrder">进入陪玩报名</button>
+      <button class="secondary wide" id="retryUpload">重新上传截图</button>
+    </section>
 
-      <section class="workspace hidden" id="playerView">
-        <div class="player-workspace-head"><div><span class="eyebrow">PLAYER STUDIO</span><h1>陪玩工作台</h1><p>今天也要闪闪发光 ♡</p></div><button class="mini-back" id="backOwner">返回老板端</button></div>
-        <div class="player-status"><div><span class="online"></span> 接单状态 <b>演示状态：休息中</b></div><button class="outline-button" id="statusBtn">切换状态</button></div>
-        <div class="player-stats"><div><small>今日接单</small><b>--</b></div><div><small>本月收入</small><b>¥ --</b></div><div><small>好评率</small><b>--</b></div></div>
-        <div class="work-card"><span class="work-icon">📋</span><div><b>订单大厅</b><small>仅展示后台已授权项目的订单</small></div><button>进入 ›</button></div>
-        <div class="work-card"><span class="work-icon">💬</span><div><b>我的消息</b><small>订单群与平台通知</small></div><button data-tab="messages">进入 ›</button></div>
-        <div class="work-card"><span class="work-icon">💰</span><div><b>收益管理</b><small>可提现金额以正式账务为准</small></div><button>查看 ›</button></div>
-        <div class="work-card"><span class="work-icon">🎀</span><div><b>我的资料与服务授权</b><small>编辑介绍、语音、擅长游戏与标签</small></div><button>管理 ›</button></div>
-        <p class="fine-print">陪玩身份需经平台审核授权。此处为界面演示，不会真实接单或结算。</p>
-      </section>
+    <section id="admin" class="page">
+      <div class="page-title"><small>CLUB MANAGEMENT</small><h1>管理端</h1><p>订单付款与 AI 初审管理。</p></div>
+      <div class="admin-stat"><div><small>待复核</small><b>12</b></div><div><small>AI 已放行</small><b>28</b></div><div><small>异常待处理</small><b>3</b></div></div>
+      <div class="section-head"><h2>付款复核队列</h2><span class="muted">示例数据</span></div>
+      <div class="admin-order"><b id="adminOrderNo">DZ-DEMO-0001</b><span class="pill green">AI 初审通过</span><p>微信 · ¥38.88 · 截图待事后核对</p><div class="admin-actions"><button class="secondary" id="markOk">复核正常</button><button class="danger" id="sendBack">打回异常</button></div><small id="adminFeedback" class="muted"></small></div>
+      <div class="section-head"><h2>收款二维码管理</h2></div>
+      <div class="qr-settings"><label>微信收款二维码<input type="file" accept="image/*"></label><label>支付宝收款二维码<input type="file" accept="image/*"></label><small>当前原型仅演示界面，正式版需安全上传并存储到服务器。</small></div>
+    </section>
+  </main>
 
-      <section class="workspace hidden" id="adminView">
-        <div class="admin-head"><div><span class="eyebrow">CONTROL CENTER</span><h1>平台管理后台</h1><p>冬至 CLUB · 管理员工作空间</p></div><div class="admin-seal">✦<small>ADMIN</small></div></div>
-        <div class="admin-warning">演示后台 · 当前没有连接真实用户、订单或财务数据。</div>
-        <div class="admin-overview"><div><small>今日订单</small><b>--</b></div><div><small>待审核</small><b>--</b></div><div><small>待处理退款</small><b>--</b></div><div><small>待提现</small><b>--</b></div></div>
-        <div class="admin-grid">
-          <button><span>📊</span><b>平台总览</b><small>运营数据与趋势</small></button>
-          <button><span>👥</span><b>用户管理</b><small>用户与陪玩审核</small></button>
-          <button><span>🎮</span><b>游戏与项目</b><small>价格、时长、授权</small></button>
-          <button><span>🧾</span><b>订单管理</b><small>订单、客诉与退款</small></button>
-          <button><span>💳</span><b>财务与充值</b><small>账务、充值、提现</small></button>
-          <button><span>🏡</span><b>VIP 专属小窝</b><small>等级与开通规则</small></button>
-          <button><span>💬</span><b>消息与客服</b><small>公告、客服与群聊</small></button>
-          <button><span>⚙️</span><b>平台设置</b><small>主题、素材与权限</small></button>
-        </div>
-        <button class="mini-back admin-exit" id="exitAdmin">退出管理演示</button>
-      </section>
-    </main>
-
-    <nav class="bottom-nav" id="ownerNav">
-      <button class="nav-item active" data-tab="home"><span>⌂</span><small>首页</small></button>
-      <button class="nav-item" data-tab="players"><span>♡</span><small>陪玩</small></button>
-      <button class="nav-item" data-tab="rank"><span>♕</span><small>排行榜</small></button>
-      <button class="nav-item" data-tab="messages"><span>✉</span><small>消息</small></button>
-      <button class="nav-item" data-tab="me"><span>☻</span><small>我的</small></button>
-    </nav>
-    <nav class="bottom-nav player-nav hidden" id="playerNav">
-      <button class="nav-item active"><span>⌂</span><small>首页</small></button><button class="nav-item"><span>▤</span><small>订单</small></button><button class="nav-item"><span>✉</span><small>消息</small></button><button class="nav-item"><span>￥</span><small>收益</small></button><button class="nav-item"><span>☻</span><small>我的</small></button>
-    </nav>
-  </div>
-
-  <div class="modal-backdrop hidden" id="modal">
-    <div class="modal-card"><button class="modal-close" id="closeModal">×</button><div class="modal-emoji" id="modalEmoji">❄️</div><span class="eyebrow">WINTER CLUB</span><h2 id="modalTitle">温馨提示</h2><p id="modalText">这是一个交互原型。</p><button class="primary-button full" id="modalOk">我知道啦</button></div>
-  </div>
-  <script src="app.js"></script>
-</body>
-</html>
+  <nav class="bottom-nav">
+    <button class="nav active" data-page="home"><span>⌂</span>首页</button>
+    <button class="nav" data-page="companions"><span>♡</span>陪玩</button>
+    <button class="nav" data-page="rank"><span>♛</span>排行榜</button>
+    <button class="nav" data-page="messages"><span>✉</span>消息</button>
+    <button class="nav" data-page="mine"><span>☻</span>我的</button>
+  </nav>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
